@@ -43,7 +43,8 @@
 # 0x17 - osc b fine
 #
 # The state of each of the 22 black buttons is stored in the most significant
-# bit of the patch addresses below. The state of the grey buttons is not stored.
+# bit of the patch addresses below. The state of the grey and orage buttons is
+# not stored.
 #
 # 0x00 - osc a pulse
 # 0x01 - osc a ramp
